@@ -19,7 +19,7 @@ python 从3.4 版本开始提供了 asyncio 模块, 可以使用协程编写并�
 
 asyncio 使用一个 event 循环来调度执行协程，例如:
 
-* async_concurrent.py
+* asyncio_concurrent.py
 
 ```
 import asyncio
@@ -38,13 +38,51 @@ loop.run_until_complete(print_sum(1, 2))
 loop.close()
 ```
 
-* output:
+* output: print_sum 函数会等待 compute 函数完成
 
 ```
 compute 1 + 2
 1 + 2 = 3
 ```
 
+* 例2: asyncio_multi_jobs.py
+
+```python
+# python3 asyncio_concurrent.py
+import asyncio
+
+async def factorial(name, number):
+    f = 1
+    for i in range(2, number + 1):
+        print("Task {} compute factorial({})...".format(name, i))
+        await asyncio.sleep(1)
+        f *= i
+    print("Task {} compute factorial({}) = {}".format(name, number, f))
+
+
+loop = asyncio.get_event_loop()
+loop.run_until_complete(asyncio.gather(
+    factorial("A", 2),
+    factorial("B", 3),
+    factorial("C", 4),
+))
+
+```
+
+* output
+
+```python
+# python3 asyncio_multi_jobs.py
+Task A compute factorial(2)...
+Task B compute factorial(2)...
+Task C compute factorial(2)...
+Task A compute factorial(2) = 2
+Task B compute factorial(3)...
+Task C compute factorial(3)...
+Task B compute factorial(3) = 6
+Task C compute factorial(4)...
+Task C compute factorial(4) = 24
+```
 
 
 # Reference
