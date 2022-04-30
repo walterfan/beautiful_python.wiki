@@ -2,7 +2,8 @@ Welcome to the beautiful_python wiki!
 
 1) prepare your environment
 
-Recommend Python version 3
+Recommend Python version 3 and [virtualenv](virtualenv), another option is [pipenv](pipenv)
+Take [virtualenv](virtualenv) as example
 
 ```
 brew install libev
