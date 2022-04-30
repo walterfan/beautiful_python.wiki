@@ -17,7 +17,35 @@ python 从3.4 版本开始提供了 asyncio 模块, 可以使用协程编写并�
 
 第一种方法创建的函数通常使用 `await <future>` 来等待其完成
 
-asyncio 使用一个 event 循环来调度执行协程，
+asyncio 使用一个 event 循环来调度执行协程，例如:
+
+* async_concurrent.py
+
+```
+import asyncio
+
+async def compute(x, y):
+    print("compute {} + {}".format(x, y))
+    await asyncio.sleep(1.0)
+    return x + y
+
+async def print_sum(x, y):
+    result = await compute(x, y)
+    print("{} + {} = {}".format(x, y, result))
+
+loop = asyncio.get_event_loop()
+loop.run_until_complete(print_sum(1, 2))
+loop.close()
+```
+
+* output:
+
+```
+compute 1 + 2
+1 + 2 = 3
+```
+
+
 
 # Reference
 * [asyncio](https://docs.python.org/3/library/asyncio.html)
