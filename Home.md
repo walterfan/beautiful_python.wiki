@@ -18,10 +18,13 @@ pip install -r requirements.txt
 ```
 
 2) create your environment file
+
+Take Flask as example
+
 ```
 # vi .env
 
-FLASK_APP=app
+FLASK_APP=beautiful_python
 
 MAIL_SERVER = smtp.163.com
 MAIL_PORT = 465
