@@ -21,7 +21,7 @@ asyncio 使用一个 event 循环来调度执行协程，例如:
 
 * asyncio_concurrent.py
 
-```
+```python
 import asyncio
 
 async def compute(x, y):
@@ -48,7 +48,9 @@ compute 1 + 2
 * 例2: asyncio_multi_jobs.py
 
 ```python
+
 # python3 asyncio_concurrent.py
+
 import asyncio
 
 async def factorial(name, number):
@@ -69,10 +71,10 @@ loop.run_until_complete(asyncio.gather(
 
 ```
 
-* output
+* output: A, B, C 是交替执行的，计算量少的先完成
 
-```python
-# python3 asyncio_multi_jobs.py
+```
+
 Task A compute factorial(2)...
 Task B compute factorial(2)...
 Task C compute factorial(2)...
