@@ -38,9 +38,10 @@ loop.run_until_complete(print_sum(1, 2))
 loop.close()
 ```
 
-* output: print_sum 函数会等待 compute 函数完成
+* 执行结果: print_sum 函数会等待 compute 函数完成
 
 ```
+# python3 asyncio_concurrent.py
 compute 1 + 2
 1 + 2 = 3
 ```
@@ -48,8 +49,6 @@ compute 1 + 2
 * 例2: asyncio_multi_jobs.py
 
 ```python
-
-# python3 asyncio_concurrent.py
 
 import asyncio
 
@@ -71,9 +70,11 @@ loop.run_until_complete(asyncio.gather(
 
 ```
 
-* output: A, B, C 是交替执行的，计算量少的先完成
+* 执行结果: A, B, C 是交替执行的，计算量少的先完成
 
 ```
+
+# python3 asyncio_multi_jobs.py
 
 Task A compute factorial(2)...
 Task B compute factorial(2)...
