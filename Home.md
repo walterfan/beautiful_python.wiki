@@ -21,5 +21,5 @@ pip install -r requirements.txt
 # Learn and practice
 
 ## Beautiful Libraries
-* [asyncio](asyncio), [aiohttp][aiohttp]
+* [asyncio](asyncio), [aiohttp](aiohttp)
 * [aiortc](aiortc)
