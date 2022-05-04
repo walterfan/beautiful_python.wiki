@@ -1,4 +1,12 @@
 * lambda is a anonymous function
+```
+def function_name(parameters, ...):
+    return expression
+
+function_name = lambda parameters, ...: expression
+```
+
+such as:
 
 ```
 def add1(x, y):
