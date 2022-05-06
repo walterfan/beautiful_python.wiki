@@ -28,3 +28,18 @@ pip install -r requirements.txt
 # FAQ
 * [decorator](decorator)
 * [lambda](lambda)
+
+## how to upgrade python to 3.9 on ubuntu16
+```
+apt-get update
+apt-key adv --refresh-keys --keyserver keyserver.ubuntu.com
+apt-get -y install software-properties-common
+add-apt-repository ppa:deadsnakes/ppa
+apt-get update     
+apt-get -y install python3.9 python3.9-distutils
+apt remove python3.5-minimal -y
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py \
+    && python3.9 get-pip.py \
+    && rm get-pip.py
+```
+ln -sf /usr/bin/python3.9 /usr/bin/python3
