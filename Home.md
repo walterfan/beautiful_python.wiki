@@ -29,5 +29,13 @@ pip install -r requirements.txt
 * [decorator](decorator)
 * [lambda](lambda)
 
+## How to make statistics for test coverage?
+
+refer to https://coverage.readthedocs.io/en/6.1.2/index.html
+
+```
+coverage run -m pytest arg1 arg2 arg3
+```
+ 
 ## which test framework is better? 
 Check details of [unittest](unittest), [pytest](pytest), [asynctest](asynctest) or [doctest](doctest)
