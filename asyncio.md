@@ -6,6 +6,22 @@
 
 可以一件事做完再做另外一件，也可以一件事做到一半，在等待别人反馈时去做另外一件事，等反馈来了再回头重新开始之前暂停的事，这种方式就叫做协和。
 
+
+asyncio provides a set of high-level APIs to:
+
+* run Python coroutines concurrently and have full control over their execution;
+* perform network IO and IPC;
+* control subprocesses;
+* distribute tasks via queues;
+* synchronize concurrent code;
+
+Additionally, there are low-level APIs for library and framework developers to:
+
+* create and manage event loops, which provide asynchronous APIs for networking, running subprocesses, handling OS signals, etc;
+* implement efficient protocols using transports;
+* bridge callback-based libraries and code with async/await syntax.
+
+
 # asyncio 用法
 
 python 从3.4 版本开始提供了 asyncio 模块, 可以使用协程编写并发的单线程程序。
