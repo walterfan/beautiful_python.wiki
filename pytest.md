@@ -1,6 +1,10 @@
 # Overview
 
-* test steps
+* 约定
+  - 文件名 test_xxx.py
+  - 方法名 def test_xxx():
+
+* Test Steps 测试步骤
   - Arrange
   - Act
   - Assert
