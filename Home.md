@@ -28,7 +28,7 @@ pip install -r requirements.txt
 # Cookbook
 * [decorator](decorator)
 * [lambda](lambda)
-* [pytest]
+* [pytest](pytest)
 
 # FAQ
 ## How to make statistics for test coverage?
