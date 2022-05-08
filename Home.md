@@ -25,10 +25,12 @@ pip install -r requirements.txt
 * [aiortc](aiortc)
 * [python3-dtls](python3-dtls)
 
-# FAQ
+# Cookbook
 * [decorator](decorator)
 * [lambda](lambda)
+* [pytest]
 
+# FAQ
 ## How to make statistics for test coverage?
 
 refer to https://coverage.readthedocs.io/en/6.1.2/index.html
