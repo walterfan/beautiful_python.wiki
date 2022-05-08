@@ -11,7 +11,7 @@
   - Cleanup
 
 
-* pytest discovers all tests following its Conventions for Python test discovery, so it finds both test_ prefixed functions. There is no need to subclass anything, but make sure to prefix your class with Test otherwise the class will be skipped. We can simply run the module by passing its filename:
+# Quick Start
 
 ```
 # content of test_class.py
@@ -30,6 +30,43 @@ run
 ```
 $ pytest -s -q test_class.py
 ```
+
+# Test Fixture
+
+或翻译成测试夹具，在测试方法之前或之后，为测试方法进行前置的准备或后置的清理工作, 参见 https://docs.pytest.org/en/7.1.x/reference/fixtures.html#fixtures
+
+```
+import pytest
+
+
+@pytest.fixture
+def order():
+    return []
+
+
+@pytest.fixture
+def outer(order, inner):
+    order.append("outer")
+
+
+class TestOne:
+    @pytest.fixture
+    def inner(self, order):
+        order.append("one")
+
+    def test_order(self, order, outer):
+        assert order == ["one", "outer"]
+
+
+class TestTwo:
+    @pytest.fixture
+    def inner(self, order):
+        order.append("two")
+
+    def test_order(self, order, outer):
+        assert order == ["two", "outer"]
+```
+
 # FAQ
 
 ## Q. how to capture the output
