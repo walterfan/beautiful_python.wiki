@@ -27,6 +27,8 @@ pip install -r requirements.txt
 
 # Cookbook
 * [decorator](decorator)
+* [iterator](iterator)
+* [generator](generator)
 * [lambda](lambda)
 * [pytest](pytest)
 
