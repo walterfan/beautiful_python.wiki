@@ -43,3 +43,19 @@ coverage run -m pytest arg1 arg2 arg3
  
 ## which test framework is better? 
 Check details of [unittest](unittest), [pytest](pytest), [asynctest](asynctest) or [doctest](doctest)
+
+## Install python3.7 on Ubuntu16
+```
+sudo apt update
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.7
+
+# Create virtual environment with python3.7
+sudo apt-get install python3-pip
+sudo pip3 install virtualenv
+virtualenv -p /usr/bin/python3.7 venv
+source venv/bin/activate
+```
+
