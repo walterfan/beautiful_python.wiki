@@ -46,16 +46,13 @@ Check details of [unittest](unittest), [pytest](pytest), [asynctest](asynctest) 
 
 ## Install python3.7 on Ubuntu16
 ```
-sudo apt update
-sudo apt install software-properties-common
-sudo add-apt-repository ppa:deadsnakes/ppa
-sudo apt update
-sudo apt install python3.7
+wget https://www.python.org/ftp/python/3.7.9/Python-3.7.9.tgz
+tar xvfz Python-3.7.9.tgz
+cd Python-3.7.9
+./configure
+make
+make install
 
-# Create virtual environment with python3.7
-sudo apt-get install python3-pip
-sudo pip3 install virtualenv
-virtualenv -p /usr/bin/python3.7 venv
-source venv/bin/activate
+
 ```
 
