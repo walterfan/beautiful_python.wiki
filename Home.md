@@ -31,6 +31,7 @@ pip install -r requirements.txt
 * [generator](generator)
 * [lambda](lambda)
 * [pytest](pytest)
+* [struct](struct)
 
 # FAQ
 ## How to make statistics for test coverage?
