@@ -18,6 +18,12 @@ pip install -r requirements.txt
 
 ```
 
+## use jupyter notebook
+
+```
+nohup ./bin/jupyter notebook --ip <host> --port 8888 &
+```
+
 # Learn and practice
 
 ## Beautiful Libraries
