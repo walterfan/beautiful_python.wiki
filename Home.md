@@ -1,6 +1,24 @@
 Welcome to the beautiful_python wiki!
 
 # Get Started
+## setup pip mirror
+
+```
+mkdir ~/.pip
+cat <<EOF > ~/.pip/pip.conf
+[global]
+trusted-host =  mirrors.aliyun.com
+index-url = http://mirrors.aliyun.com/pypi/simple
+EOF
+```
+
+## setup virtual environment
+```
+python3 -m venv venv
+source venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 ## prepare your environment
 
 Recommend Python version 3 and [virtualenv](virtualenv), another option is [pipenv](pipenv)
