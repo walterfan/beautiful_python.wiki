@@ -4,7 +4,7 @@ Welcome to the beautiful_python wiki!
 ## setup pip mirror
 
 ```
-mkdir ~/.pip
+mkdir -p ~/.pip
 cat <<EOF > ~/.pip/pip.conf
 [global]
 trusted-host =  mirrors.aliyun.com
