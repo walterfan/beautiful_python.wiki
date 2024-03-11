@@ -58,6 +58,27 @@ nohup ./bin/jupyter notebook --ip <host> --port 8888 &
 * [struct](struct)
 
 # FAQ
+
+## 什么是闭包?
+
+函数 inner 定义在函数 f 的作用域中，并且在 inner 中使用了 f 中的局部变量 n，这就构成了一个闭包。闭包绑定了外部的变量，所以调用函数 f 的结果是打印 1 和『x』。这类似于普通模块函数和模块中定义的全局变量的关系，修改外部变量能影响内部作用域中的值，而在内部作用域中定义同名变量则将遮蔽（隐藏）外部变量。
+
+```
+def calculate():
+    num = 1
+    def inner_func():
+        nonlocal num
+        num += 2
+        return num
+    return inner_func
+
+# call the outer function
+odd = calculate()
+
+# call the inner function
+print(odd())
+```
+
 ## How to make statistics for test coverage?
 
 refer to https://coverage.readthedocs.io/en/6.1.2/index.html
